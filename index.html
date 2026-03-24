@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ختمة القرآن الكريم الأسبوعية</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-content">
+                <h1>ختمة القرآن الكريم الأسبوعية</h1>
+                <p>شارك في ختم كتاب الله معنا كل أسبوع</p>
+                <p> نسألكم الدعاء </p>
+            </div>
+        </header>
+
+        <section class="controls-section">
+            <div class="control-group">
+                <label for="week-start">بداية الأسبوع (السبت):</label>
+                <input type="date" id="week-start" title="اختر تاريخ البداية">
+            </div>
+            <div class="control-group">
+                <label for="week-end">نهاية الأسبوع (الجمعة):</label>
+                <input type="text" id="week-end" readonly placeholder="يتم حسابه تلقائياً">
+            </div>
+            <div class="control-group name-input-group">
+                <label for="user-name">اسم المشترك:</label>
+                <input type="text" id="user-name" placeholder="أدخل اسمك الكريم هنا...">
+            </div>
+        </section>
+
+        <section class="juz-grid-section">
+            <div class="grid-header">
+                <h2>توزيع الأجزاء</h2>
+                <div class="legend">
+                    <span class="legend-item"><span class="color-box available"></span> متاح</span>
+                    <span class="legend-item"><span class="color-box selected"></span> محجوز</span>
+                </div>
+            </div>
+            <div id="juz-grid" class="juz-grid">
+                <!-- Javascript will generate 30 parts here -->
+            </div>
+        </section>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+
+    <script type="module" src="script.js"></script>
+</body>
+
+</html>
